@@ -3,26 +3,37 @@
 
 <!-- ==================== HEADER BANNER ==================== -->
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer&amp;descAlignY=58&amp;descSize=18"
-width="100%"
-alt="Srikanth Y Profile Banner"
-/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Srikanth Y Profile Banner"/>
+
 <!-- ==================== TYPING ANIMATION ==================== -->
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Passionate+Software+Developer;Java+and+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud;Developing+Real-Time+Distributed+Systems;Turning+Ideas+Into+Reality" alt="Typing Animation"/>
+
 <br/>
+
 <!-- ==================== PROFILE BADGES ==================== -->
-<h3>Software Developer | Java Full Stack Developer | Cloud Enthusiast</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+React+%7C+Golang;Exploring+Cloud+Computing+%26+AWS;Developing+%26+Event-Driven+Systems;Turning+Ideas+Into+Real-World+Applications" alt="Typing Animation"/>
+<h3>Software Developer | Java Full Stack Developer</h3>
+
+<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-7C3AED?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Degree"/>
+
+<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-A78BFA?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Specialization"/>
+
+<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-EC4899?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Location"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Srikanthy07&amp;color=6D28D9&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<img src="https://img.shields.io/github/followers/Srikanthy07?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="Followers"/>
+
+<img src="https://img.shields.io/github/stars/Srikanthy07?style=for-the-badge&amp;color=8B5CF6&amp;labelColor=1a1a2e" alt="Stars"/>
+
+</div>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-A78BFA?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-EC4899?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-
-<br/>
+---
 
 ## 🧠 About Me
 
@@ -284,13 +295,23 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Srikanthy07&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=c9d1d9" alt="GitHub Statistics"/>
+<!-- PROFILE SUMMARY -->
 
-<img height="180" src="https://streak-stats.demolab.com/?user=Srikanthy07&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Srikanthy07&amp;theme=tokyonight" alt="GitHub Profile Summary"/>
 
 <br/><br/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srikanthy07&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;text_color=c9d1d9" alt="Most Used Programming Languages"/>
+<!-- MOST USED LANGUAGES -->
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Srikanthy07&amp;theme=tokyonight" alt="Most Used Languages"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Srikanthy07&amp;theme=tokyonight" alt="GitHub Statistics"/>
+
+<br/><br/>
+
+<!-- CONTRIBUTION STREAK -->
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=Srikanthy07&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -300,7 +321,7 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Srikanthy07&amp;bg_color=0d1117&amp;color=A78BFA&amp;line=8B5CF6&amp;point=FFFFFF&amp;area=true&amp;area_color=7C3AED&amp;hide_border=true" alt="GitHub Contribution Activity"/>
+<img width="95%" src="https://ghchart.rshah.org/A78BFA/Srikanthy07" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -313,57 +334,6 @@ Affiliated to Anna University
 <img src="https://raw.githubusercontent.com/Srikanthy07/Srikanthy07/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
 </div>
-
-<!--
-GITHUB CONTRIBUTION SNAKE ACTION
-
-Create:
-.github/workflows/snake.yml
-
-Add the following workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-SETUP:
-1. Create .github/workflows/snake.yml.
-2. Add the workflow above.
-3. Push it to your main branch.
-4. Enable read/write repository permissions for GitHub Actions.
-5. Run the workflow from the Actions tab.
-6. Verify that the output branch is generated.
--->
 
 ---
 
@@ -425,7 +395,7 @@ open_to:
 
 *"Building today, learning every day, and engineering tomorrow."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:A78BFA,100:EC4899&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner"/>
 
 **✨ Keep Learning · Keep Building · Keep Innovating ✨**
 
