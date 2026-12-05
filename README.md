@@ -33,32 +33,6 @@ alt="Srikanth Y Profile Banner"
 <img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=7C3AED&labelColor=1A1B27" alt="GitHub Followers"/>
 <img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=EC4899&labelColor=1A1B27" alt="GitHub Stars"/>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Focus-Backend%20%26%20Full%20Stack-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Interest-Cloud%20%26%20IoT-A78BFA?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mindset-Always%20Learning-EC4899?style=flat-square"/>
-
-</div>
-
-<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-6D28D9?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Degree"/>
-
-<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-7C3AED?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Specialization"/>
-
-<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-4C1D95?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Location"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Srikanthy07&amp;color=6D28D9&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
-
-<img src="https://img.shields.io/github/followers/Srikanthy07?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="GitHub Followers"/>
-
-<img src="https://img.shields.io/github/stars/Srikanthy07?style=for-the-badge&amp;color=8B5CF6&amp;labelColor=1a1a2e" alt="GitHub Stars"/>
-
-</div>
-
-<br/>
-
 ---
 
 ## 🧠 About Me
