@@ -335,23 +335,17 @@ open_to:
 
 <div align="center">
 
-<a href="[YOUR_LINKEDIN_URL]">
+<a href="https://www.linkedin.com/in/srikanthy07/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="mailto:[YOUR_EMAIL]">
+<a href="mailto:srikanthxfs.dev@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
 </a>
 
 <a href="[YOUR_PORTFOLIO_URL]">
   <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/>
 </a>
-
-<a href="[YOUR_INSTAGRAM_URL]">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/>
-</a>
-
-</div>
 
 ---
 
