@@ -293,22 +293,6 @@ Affiliated to Anna University
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<!-- PROFILE SUMMARY -->
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Srikanthy07&amp;theme=tokyonight" alt="GitHub Profile Summary"/>
-
-<br/><br/>
-
-<!-- MOST USED LANGUAGES -->
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Srikanthy07&amp;theme=tokyonight" alt="Most Used Languages"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Srikanthy07&amp;theme=tokyonight" alt="GitHub Statistics"/>
-
-<br/><br/>
-
 <!-- CONTRIBUTION STREAK -->
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=Srikanthy07&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
@@ -324,31 +308,6 @@ Affiliated to Anna University
 <img width="95%" src="https://ghchart.rshah.org/A78BFA/Srikanthy07" alt="GitHub Contribution Activity"/>
 
 </div>
-
----
-
-## 🐍 Contribution Snake
-
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Srikanthy07/Srikanthy07/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Srikanthy07/Srikanthy07/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Srikanthy07/Srikanthy07/output/github-contribution-grid-snake.svg"
-    width="100%"/>
-</picture>
-
-</div>
-
----
 
 ---
 
