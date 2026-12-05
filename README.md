@@ -1,20 +1,23 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Srikanth%20Y&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20Full%20Stack%20%7C%20Cloud%20%26%20IoT&descAlignY=58&descSize=18" alt="Srikanth Y Profile Banner" />
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Passionate+Software+Developer;Java+%26+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud+%26+IoT+Technologies;Developing+Real-Time+Distributed+Systems;Learning+Every+Day+%26+Building+Innovations!" alt="Typing animation" />
+<!-- ==================== HEADER BANNER ==================== -->
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Cloud%20%26%20IoT%20Enthusiast&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Srikanth Y Profile Banner"/>
 
-![Degree](https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Specialization](https://img.shields.io/badge/Specialization-Java%20Full%20Stack-7C3AED?style=for-the-badge&logo=java&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Passionate+Software+Developer;Java+and+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud+and+IoT;Developing+Real-Time+Distributed+Systems;Turning+Ideas+Into+Reality" alt="Typing animation"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
-![Stars](https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?style=for-the-badge&color=8B5CF6&labelColor=1a1a2e)
+<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-6D28D9?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Degree"/>
+<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-7C3AED?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Specialization"/>
+<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-4C1D95?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Location"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&amp;color=6D28D9&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?style=for-the-badge&amp;color=8B5CF6&amp;labelColor=1a1a2e" alt="Stars"/>
 
 </div>
 
@@ -28,20 +31,31 @@
 
 ```yaml
 name: "Srikanth Y"
-role: "Software Developer · Java Full Stack Developer"
+role: "Software Developer"
+specialization: "Java Full Stack Development"
 education: "B.Tech Information Technology"
-focus: "Backend Engineering · Cloud Computing · IoT"
-interests: "Distributed Systems · AWS · AI Integration"
-mindset: "Clean Architecture · Problem Solving · Continuous Learning"
+focus:
+  - Backend Engineering
+  - Cloud Computing
+  - IoT Development
+  - Distributed Systems
+interests:
+  - AWS Cloud Architecture
+  - Event-Driven Architecture
+  - AI Integration
+  - Enterprise Applications
+mindset: "Clean Architecture, Problem Solving, Continuous Learning"
 ```
 
 </div>
 
-I'm a Software Developer with a B.Tech in Information Technology and specialization in Java Full Stack Development. I have hands-on experience developing enterprise web applications, backend services, real-time IoT platforms, and cloud-integrated systems.
+I'm a Software Developer with a B.Tech in Information Technology and a specialization in Java Full Stack Development.
 
-My technical experience includes Java, Spring Boot, React, TypeScript, Golang, PostgreSQL, MySQL, Kafka, Redis, and AWS services. I enjoy designing scalable architectures, implementing secure backend systems, integrating cloud services, and solving real-world engineering challenges.
+I enjoy designing and developing scalable web applications, backend services, cloud-integrated platforms, and real-time IoT solutions.
 
-Currently, I'm working on IoT platform development, AWS cloud integration, device security, and enterprise application architecture.
+My technical experience includes Java, Spring Boot, React, TypeScript, Golang, PostgreSQL, MySQL, Kafka, Redis, and AWS technologies.
+
+I am particularly interested in backend engineering, distributed systems, cloud architecture, device security, and building production-ready applications.
 
 **🔭 Open to:** Software Developer · Java Developer · Backend Developer · Full Stack Developer
 
@@ -54,37 +68,37 @@ Currently, I'm working on IoT platform development, AWS cloud integration, devic
 **Programming Languages**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,go,js,ts,python,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=java,go,js,ts,python,c,cpp&amp;theme=dark" alt="Programming Languages"/>
 </p>
 
-**Frontend Development**
+**Web Development**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite,bootstrap&amp;theme=dark" alt="Frontend Technologies"/>
 </p>
 
 **Backend Development**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate&amp;theme=dark" alt="Backend Technologies"/>
 </p>
 
-**Databases & Messaging**
+**Databases and Messaging**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka&amp;theme=dark" alt="Databases and Messaging"/>
 </p>
 
-**Cloud & DevOps**
+**Cloud and DevOps**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux&amp;theme=dark" alt="Cloud and DevOps"/>
 </p>
 
-**Tools**
+**Development Tools**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman,maven,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman,maven,androidstudio&amp;theme=dark" alt="Development Tools"/>
 </p>
 
 </div>
@@ -94,18 +108,24 @@ Currently, I'm working on IoT platform development, AWS cloud integration, devic
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🔹 Reactive IoT Platform – Real-Time Telemetry Monitoring & Processing System</b></summary>
+<summary><b>🔹 Reactive IoT Platform – Real-Time Telemetry Monitoring and Processing System</b></summary>
+
 <br/>
 
 A scalable IoT platform designed to onboard connected devices, process real-time telemetry, monitor device health, and generate alerts using an event-driven architecture.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Golang, React, TypeScript, RxJS, Kafka, Redis, PostgreSQL, AWS |
+| **Backend** | Golang |
+| **Frontend** | React, TypeScript, RxJS, Vite |
+| **Database** | PostgreSQL |
+| **Messaging** | Apache Kafka, MQTT |
+| **Caching** | Redis |
 | **Cloud** | AWS IoT Core, Cognito, API Gateway, S3 |
-| **Infrastructure** | Docker, Terraform, AWS |
+| **Infrastructure** | Docker, Terraform |
 | **Focus** | Real-Time Processing, Device Security, Distributed Systems |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+
+**Key Implementations**
 
 - Developed a Go-based reactive processing engine using goroutines, channels, and worker pools.
 - Implemented Filter → Transform → Aggregate → Alert telemetry processing.
@@ -117,45 +137,57 @@ A scalable IoT platform designed to onboard connected devices, process real-time
 - Designed AWS API Gateway HTTP API v2 integration.
 - Worked on Terraform-based AWS infrastructure automation.
 
+**Focus:** Real-Time IoT, Cloud Architecture, Device Security, Event-Driven Systems.
+
 </details>
 
 <details>
-<summary><b>🔹 TARA Tool – Threat Analysis & Risk Assessment</b></summary>
+<summary><b>🔹 TARA Tool – Automotive Threat Analysis and Risk Assessment</b></summary>
+
 <br/>
 
-An automotive cybersecurity assessment platform designed to support Threat Analysis and Risk Assessment workflows and manage vehicle cybersecurity risks.
+An automotive cybersecurity assessment platform designed to support Threat Analysis and Risk Assessment workflows and help manage vehicle cybersecurity risks.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | React, TypeScript, Java, Spring Boot, PostgreSQL |
+| **Frontend** | React, TypeScript |
+| **Backend** | Java, Spring Boot |
+| **Database** | PostgreSQL |
 | **Architecture** | Full Stack Web Application |
-| **Focus** | Automotive Cybersecurity, Risk Assessment |
 | **Future Scope** | AI-Assisted Threat Analysis |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+| **Focus** | Automotive Cybersecurity and Risk Assessment |
+
+**Key Functional Areas**
 
 - Project and vehicle asset management.
 - Threat identification and damage scenario analysis.
 - Attack path and attack feasibility assessment.
 - Risk evaluation and risk treatment.
 - Security goals and cybersecurity requirements.
-- Traceability and assessment workflows.
+- Assessment workflows and traceability.
 - Future AI integration for intelligent cybersecurity analysis.
+
+**Focus:** Automotive Cybersecurity, TARA Workflows, Enterprise Application Development.
 
 </details>
 
 <details>
 <summary><b>🔹 IAST Quality Management Portal</b></summary>
+
 <br/>
 
 An enterprise web application designed to manage quality-related documents, templates, lessons learned, assessment checklists, and website analytics.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Java 21, Spring Boot 3.5, Thymeleaf, MySQL 8 |
+| **Backend** | Java 21, Spring Boot 3.5 |
+| **Frontend** | Thymeleaf, HTML, CSS, JavaScript |
+| **Database** | MySQL 8 |
 | **Architecture** | MVC Web Application |
-| **Focus** | Enterprise Application, Document Management |
 | **Storage** | MySQL LONGBLOB |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+| **Focus** | Enterprise Application and Document Management |
+
+**Key Implementations**
 
 - Developed public and administrative portal functionality.
 - Implemented Document Management System.
@@ -164,21 +196,27 @@ An enterprise web application designed to manage quality-related documents, temp
 - Implemented assessment checklist functionality.
 - Worked on website analytics and application security.
 
+**Focus:** Java Enterprise Development, Document Management, Backend Engineering.
+
 </details>
 
 <details>
 <summary><b>🔹 SafeGuard AI – PPE Compliance Monitoring System</b></summary>
+
 <br/>
 
-An AI-powered machine vision platform designed to monitor workplace Personal Protective Equipment (PPE) compliance.
+An AI-powered machine vision platform designed to monitor workplace Personal Protective Equipment compliance.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Node.js, Express.js, Prisma, PostgreSQL, JavaScript |
+| **Backend** | Node.js, Express.js |
+| **Database** | PostgreSQL |
+| **ORM** | Prisma |
 | **Communication** | Socket.IO |
 | **Visualization** | Chart.js |
-| **Focus** | AI-Based Detection, Real-Time Monitoring |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+| **Focus** | AI-Based Detection and Real-Time Monitoring |
+
+**Key Implementations**
 
 - Developed backend services for PPE compliance management.
 - Integrated PostgreSQL using Prisma ORM.
@@ -186,20 +224,26 @@ An AI-powered machine vision platform designed to monitor workplace Personal Pro
 - Designed compliance dashboards and monitoring visualizations.
 - Worked on application integration and data processing.
 
+**Focus:** AI-Based Monitoring, Real-Time Communication, Workplace Safety.
+
 </details>
 
 <details>
 <summary><b>🔹 Hostel Outpass Management System</b></summary>
+
 <br/>
 
 A web-based application designed to simplify hostel outpass requests, approvals, and student management.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Java, Spring Boot, MySQL, HTML, CSS, JavaScript |
+| **Backend** | Java, Spring Boot |
+| **Frontend** | HTML, CSS, JavaScript |
+| **Database** | MySQL |
 | **Architecture** | Full Stack Web Application |
-| **Focus** | Request Management, Approval Workflow |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+| **Focus** | Request Management and Approval Workflow |
+
+**Key Implementations**
 
 - Developed backend REST APIs.
 - Implemented student outpass request management.
@@ -210,16 +254,20 @@ A web-based application designed to simplify hostel outpass requests, approvals,
 
 <details>
 <summary><b>🔹 Local Body Tax Collection System</b></summary>
+
 <br/>
 
 A desktop-based application developed to manage local body tax collection and database records.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Java Swing, JDBC, MySQL |
-| **Architecture** | Desktop Application |
-| **Focus** | Database Management, Tax Collection |
-| **Repository** | [Project Repository](https://github.com/[YOUR_GITHUB_USERNAME]) |
+| **Language** | Java |
+| **UI** | Java Swing |
+| **Database** | MySQL |
+| **Connectivity** | JDBC |
+| **Focus** | Database Management and Tax Collection |
+
+**Key Implementations**
 
 - Developed Java Swing user interfaces.
 - Integrated MySQL using JDBC.
@@ -232,7 +280,7 @@ A desktop-based application developed to manage local body tax collection and da
 ## 💼 Experience
 
 **Software Development Intern** · IAST Software Solutions Pvt. Ltd.  
-`2026`
+`2026 – Present`
 
 - Contributed to enterprise software development and application engineering.
 - Worked on Java and Spring Boot-based web application development.
@@ -274,7 +322,6 @@ Affiliated to Anna University
 
 - **Java Full Stack Development** — LIVEWIRE Software Training Institute (2025)
 - **English Communication for Tech Professionals** — Coursera
-- **[Additional Certification Name]** — [Issuing Organization]
 
 ---
 
@@ -282,9 +329,13 @@ Affiliated to Anna University
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-SRIKANTH-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/[YOUR_GITHUB_USERNAME])
+<a href="https://github.com/[YOUR_GITHUB_USERNAME]">
+  <img src="https://img.shields.io/badge/GitHub-SRIKANTH-5B21B6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+</a>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)]([YOUR_LEETCODE_PROFILE_URL])
+<a href="[YOUR_LEETCODE_PROFILE_URL]">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode"/>
+</a>
 
 </div>
 
@@ -294,13 +345,86 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=c9d1d9" alt="GitHub Statistics"/>
 
-<img height="180" src="https://streak-stats.demolab.com/?user=[YOUR_GITHUB_USERNAME]&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak" />
+<img height="180" src="https://streak-stats.demolab.com/?user=[YOUR_GITHUB_USERNAME]&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" alt="Most used programming languages" />
+<br/><br/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;text_color=c9d1d9" alt="Most Used Programming Languages"/>
 
 </div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&amp;bg_color=0d1117&amp;color=A78BFA&amp;line=8B5CF6&amp;point=FFFFFF&amp;area=true&amp;area_color=7C3AED&amp;hide_border=true" alt="GitHub Contribution Activity"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+<!--
+GITHUB CONTRIBUTION SNAKE ACTION
+
+Create:
+.github/workflows/snake.yml
+
+Add the following workflow:
+
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+SETUP:
+1. Create .github/workflows/snake.yml.
+2. Add the workflow above.
+3. Push it to your main branch.
+4. Enable read/write repository permissions for GitHub Actions.
+5. Run the workflow from the Actions tab.
+6. Verify that the output branch is generated.
+-->
 
 ---
 
@@ -308,27 +432,28 @@ Affiliated to Anna University
 
 ```yaml
 learning:
-  - "Advanced Java & Spring Boot"
-  - "AWS Cloud Architecture & Kubernetes"
-  - "Distributed Systems & Event-Driven Architecture"
-  - "AI Integration in Enterprise Applications"
+  - "Advanced Java and Spring Boot"
+  - "AWS Cloud Architecture"
+  - "Kubernetes and Docker"
+  - "Distributed Systems"
+  - "AI Integration"
 
 building:
-  - "Reactive IoT Monitoring & Processing Platform"
-  - "TARA Tool - Automotive Cybersecurity Platform"
+  - "Reactive IoT Monitoring Platform"
+  - "TARA Tool - Automotive Cybersecurity"
   - "Enterprise Quality Management Applications"
 
 exploring:
-  - "AWS IoT Core & Device Security"
-  - "API Gateway & Cloud Infrastructure"
-  - "Kafka & Real-Time Data Processing"
-  - "AI-Powered Application Development"
+  - "AWS IoT Core and Device Security"
+  - "API Gateway and Cloud Infrastructure"
+  - "Kafka and Real-Time Data Processing"
+  - "AI-Powered Applications"
 
 open_to:
   - "Software Developer"
   - "Java Backend Developer"
   - "Full Stack Developer"
-  - "Cloud & IoT Development Opportunities"
+  - "Cloud and IoT Development"
 ```
 
 ---
@@ -338,15 +463,19 @@ open_to:
 <div align="center">
 
 <a href="[YOUR_LINKEDIN_URL]">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
 </a>
 
 <a href="[YOUR_PORTFOLIO_URL]">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="[YOUR_INSTAGRAM_URL]">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/>
 </a>
 
 </div>
@@ -357,7 +486,7 @@ open_to:
 
 *"Building today, learning every day, and engineering tomorrow."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner"/>
 
 **✨ Keep Learning · Keep Building · Keep Innovating ✨**
 
