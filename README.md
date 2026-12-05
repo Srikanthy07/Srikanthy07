@@ -43,7 +43,6 @@ technical_focus:
   - Backend Engineering
   - Full Stack Development
   - Cloud Computing
-  - IoT Development
   - Distributed Systems
 
 interests:
@@ -115,70 +114,6 @@ I'm particularly interested in backend engineering, distributed systems, cloud a
 ---
 
 ## 🚀 Featured Projects
-
-<details>
-<summary><b>🔹 Reactive IoT Platform – Real-Time Telemetry Monitoring & Processing System</b></summary>
-
-<br/>
-
-A scalable IoT platform designed to onboard connected devices, process real-time telemetry, monitor device health, and generate alerts using an event-driven architecture.
-
-| Attribute | Details |
-|---|---|
-| **Backend** | Golang |
-| **Frontend** | React, TypeScript, RxJS, Vite |
-| **Database** | PostgreSQL |
-| **Messaging** | Apache Kafka, MQTT |
-| **Caching** | Redis |
-| **Cloud** | AWS IoT Core, Cognito, API Gateway, S3 |
-| **Infrastructure** | Docker, Terraform |
-| **Focus** | Real-Time Processing, Device Security, Distributed Systems |
-
-**Key Implementations**
-
-- Developed a Go-based reactive processing engine using goroutines, channels, and worker pools.
-- Implemented Filter → Transform → Aggregate → Alert telemetry processing.
-- Integrated ESP32 devices with AWS IoT Core using MQTT.
-- Worked on PKI-based device certificate management and secure device onboarding.
-- Implemented AWS Device Shadow-based telemetry control.
-- Integrated Kafka for event-driven processing.
-- Implemented Amazon Cognito authentication and JWT-based authorization.
-- Designed AWS API Gateway HTTP API v2 integration.
-- Worked on Terraform-based AWS infrastructure automation.
-
-**Focus:** Real-Time IoT, Cloud Architecture, Device Security, Event-Driven Systems.
-
-</details>
-
-<details>
-<summary><b>🔹 TARA Tool – Automotive Threat Analysis and Risk Assessment</b></summary>
-
-<br/>
-
-An automotive cybersecurity assessment platform designed to support Threat Analysis and Risk Assessment workflows and help manage vehicle cybersecurity risks.
-
-| Attribute | Details |
-|---|---|
-| **Frontend** | React, TypeScript |
-| **Backend** | Java, Spring Boot |
-| **Database** | PostgreSQL |
-| **Architecture** | Full Stack Web Application |
-| **Future Scope** | AI-Assisted Threat Analysis |
-| **Focus** | Automotive Cybersecurity and Risk Assessment |
-
-**Key Functional Areas**
-
-- Project and vehicle asset management.
-- Threat identification and damage scenario analysis.
-- Attack path and attack feasibility assessment.
-- Risk evaluation and risk treatment.
-- Security goals and cybersecurity requirements.
-- Assessment workflows and traceability.
-- Future AI integration for intelligent cybersecurity analysis.
-
-**Focus:** Automotive Cybersecurity, TARA Workflows, Enterprise Application Development.
-
-</details>
 
 <details>
 <summary><b>🔹 IAST Quality Management Portal</b></summary>
