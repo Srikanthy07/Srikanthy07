@@ -8,15 +8,10 @@ src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;cu
 width="100%"
 alt="Srikanth Y Profile Banner"
 />
-
 <!-- ==================== TYPING ANIMATION ==================== -->
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Passionate+Software+Developer;Java+and+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud;Developing+Real-Time+Distributed+Systems;Turning+Ideas+Into+Reality" alt="Typing Animation"/>
-
 <br/>
-
 <!-- ==================== PROFILE BADGES ==================== -->
-
 <h3>Software Developer | Java Full Stack Developer | Cloud Enthusiast</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+React+%7C+Golang;Exploring+Cloud+Computing+%26+AWS;Developing+%26+Event-Driven+Systems;Turning+Ideas+Into+Real-World+Applications" alt="Typing Animation"/>
