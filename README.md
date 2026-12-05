@@ -1,70 +1,75 @@
-<!-- ==================== HERO BANNER ==================== -->
+ <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="[DARK_BANNER_URL]">
-  <source media="(prefers-color-scheme: light)" srcset="[LIGHT_BANNER_URL]">
-  <img width="100%" alt="Profile Banner" src="[LIGHT_BANNER_URL]">
-</picture>
+<!-- ==================== HEADER BANNER ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A78BFA,100:EC4899&height=220&section=header&text=Srikanth%20Yuvarajan&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20Full%20Stack%20%7C%20Cloud%20%26%20IoT&descAlignY=60&descSize=17" alt="Srikanth Yuvarajan Profile Banner"/>
+
+<h1>Hey there, I'm Srikanth Y 👋</h1>
+
+<h3>Software Developer | Java Full Stack Developer | IoT & Cloud Enthusiast</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+React+%7C+Golang;Exploring+Cloud+Computing+%26+AWS;Developing+IoT+%26+Event-Driven+Systems;Turning+Ideas+Into+Real-World+Applications" alt="Typing Animation"/>
 
 <br/>
 
-<!-- ==================== INTRODUCTION ==================== -->
+<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-A78BFA?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-EC4899?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
-<h1 align="center">
-  Hey there, I'm <a href="https://github.com/[YOUR_USERNAME]">SRIKANTH Y</a> 
-</h1>
+<br/><br/>
 
-<h3 align="center">
-  [YOUR_ROLE] | [YOUR_SPECIALIZATION] | Tech Enthusiast
-</h3>
+<img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&label=PROFILE+VIEWS&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=7C3AED&labelColor=1A1B27" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=EC4899&labelColor=1A1B27" alt="GitHub Stars"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=[YOUR_FIRST_TYPING_TEXT];[YOUR_SECOND_TYPING_TEXT];[YOUR_THIRD_TYPING_TEXT];[YOUR_FOURTH_TYPING_TEXT]" alt="Typing SVG" />
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1A1B27" alt="Stars"/>
-</p>
+<img src="https://img.shields.io/badge/Focus-Backend%20%26%20Full%20Stack-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Interest-Cloud%20%26%20IoT-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mindset-Always%20Learning-EC4899?style=flat-square"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20To-Opportunities-EF93C4?style=flat-square&logo=handshake&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based%20In-[YOUR_LOCATION]-F8BBD0?style=flat-square&logo=googlemaps&logoColor=white" />
-</p>
+</div>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+## 🧑‍💻 About Me
 
-<h2 align="center">💗 About Me</h2>
-
-<table align="center" border="0">
+<table>
 <tr>
 <td width="65%" valign="middle">
 
 ### Hello, World! 👋
 
-I'm **[YOUR_NAME]**, a passionate **[YOUR_ROLE]** who loves building innovative solutions and exploring emerging technologies.
+I'm **Srikanth Yuvarajan**, a Software Developer with a B.Tech in Information Technology and a specialization in Java Full Stack Development.
 
-- 🔭 Currently working on **[CURRENT_PROJECT]**
-- 🌱 Learning **[CURRENTLY_LEARNING]**
-- 💻 Interested in **[YOUR_INTERESTS]**
-- 🚀 Passionate about **[YOUR_PASSION]**
-- 🎯 Goal: **[YOUR_CAREER_GOAL]**
-- 💬 Ask me about **[YOUR_EXPERTISE]**
-- 🤝 Looking to collaborate on **[COLLABORATION_INTERESTS]**
-- ⚡ Fun fact: **[YOUR_FUN_FACT]**
+I enjoy designing and developing scalable web applications, backend services, cloud-integrated platforms, and real-time IoT solutions.
+
+My development journey involves working with Java, Spring Boot, React, Golang, PostgreSQL, Kafka, Redis, and AWS technologies.
+
+**A little more about me:**
+
+- 🎓 B.Tech Information Technology – 2026 Graduate
+- 💼 Software Development experience at IAST Software Solutions
+- 🔭 Currently working on IoT platforms and enterprise web applications
+- 🌱 Exploring AWS Cloud Architecture, Kubernetes and distributed systems
+- ☁️ Interested in AWS IoT Core, API Gateway, Cognito and cloud infrastructure
+- ⚙️ Passionate about backend engineering and event-driven architectures
+- 🤖 Exploring AI integration and intelligent application development
+- 🎯 Goal: Build secure, scalable and production-ready software systems
+- 🤝 Interested in collaborating on innovative software projects
 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="220" alt="Profile Illustration"/>
+<img src="https://github.com/[YOUR_GITHUB_USERNAME].png" width="200" alt="Srikanth GitHub Avatar"/>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Code-Build-7C3AED?style=for-the-badge"/>
 <br/>
-
-<img src="https://img.shields.io/badge/Code-Love-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Build-Innovate-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Learn-Innovate-A78BFA?style=for-the-badge"/>
+<br/>
+<img src="https://img.shields.io/badge/Think-Create-EC4899?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -72,90 +77,247 @@ I'm **[YOUR_NAME]**, a passionate **[YOUR_ROLE]** who loves building innovative 
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+## 🛠️ Technical Skills & Technologies
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<div align="center">
 
-<p align="center">
-  Technologies and tools I use to transform ideas into reality.
-</p>
+### 💻 Programming Languages
 
-<h3 align="center">💻 Programming Languages</h3>
+<img src="https://skillicons.dev/icons?i=java,go,js,ts,python&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,go,c,cpp&theme=light" />
-</p>
+### 🎨 Frontend Development
 
-<h3 align="center">🎨 Frontend Development</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite,bootstrap&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,redux,vite,bootstrap,tailwind&theme=light" />
-</p>
+### ⚙️ Backend Development
 
-<h3 align="center">⚙️ Backend Development</h3>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate,postman&theme=light" />
-</p>
+### 🗄️ Databases & Messaging
 
-<h3 align="center">🗄️ Databases & Messaging</h3>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka&theme=light" />
-</p>
+### ☁️ Cloud & DevOps
 
-<h3 align="center">☁️ Cloud & DevOps</h3>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,github,jenkins&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,github,jenkins&theme=light" />
-</p>
+### 🧰 Development Tools
 
-<h3 align="center">🧰 Development Tools</h3>
+<img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,androidstudio,postman,figma&theme=dark" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,androidstudio,figma&theme=light" />
-</p>
+</div>
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+## 🚀 Featured Projects
 
-<h2 align="center">📊 GitHub Statistics</h2>
+### 1. 🌐 Reactive IoT Platform
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&count_private=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
-</p>
+**Real-Time IoT Telemetry Monitoring & Processing Platform**
 
-<h3 align="center">🔥 Contribution Streak</h3>
+A cloud-integrated IoT platform designed to onboard devices, process real-time telemetry, monitor device health and generate alerts through a scalable event-driven architecture.
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&dates=EF93C4&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak"/>
-</p>
+**Technologies:**
 
-<h3 align="center">📈 Contribution Activity</h3>
+`Golang` `React` `TypeScript` `RxJS` `Kafka` `Redis` `PostgreSQL` `AWS IoT Core` `AWS Cognito` `API Gateway` `Docker` `Terraform`
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&hide_border=true" alt="Contribution Graph"/>
-</p>
+**Key Implementations:**
+
+- Developed a Go-based reactive processing engine using goroutines, channels and worker pools.
+- Implemented telemetry processing pipelines: Filter → Transform → Aggregate → Alert.
+- Integrated MQTT communication for ESP32 device telemetry.
+- Implemented AWS IoT Core device connectivity and Device Shadow-based telemetry control.
+- Worked on AWS IoT certificate-based device onboarding and PKI management.
+- Designed event-driven processing using Apache Kafka.
+- Integrated Amazon Cognito for authentication and JWT-based authorization.
+- Implemented API Gateway HTTP API v2 architecture with backend integration.
+- Worked on infrastructure automation using Terraform.
+
+**Focus:** Real-time processing, IoT security, distributed systems and cloud architecture.
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+### 2. 🔐 TARA Tool – Threat Analysis & Risk Assessment
 
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+**Automotive Cybersecurity Assessment Platform**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
+An automotive cybersecurity application designed to support Threat Analysis and Risk Assessment (TARA) workflows and help users identify threats, evaluate risks and manage cybersecurity requirements.
+
+**Planned Web Application Architecture:**
+
+`React` `TypeScript` `Java 21` `Spring Boot 3.x` `PostgreSQL` `AWS S3`
+
+**Key Functional Areas:**
+
+- Project and vehicle asset management.
+- Threat identification and damage scenario analysis.
+- Attack path and attack feasibility assessment.
+- Risk evaluation and risk treatment.
+- Security goals and cybersecurity requirements.
+- Traceability and assessment workflows.
+- Reporting and UN R155-related assessment support.
+- Future AI-assisted threat analysis and recommendations.
+
+**Focus:** Automotive cybersecurity, risk assessment and enterprise application development.
+
+---
+
+### 3. 📋 IAST Quality Management Portal
+
+**Enterprise Quality Management Web Application**
+
+A web-based Quality Management Portal developed to organize and manage quality-related documents, templates, assessment checklists and lessons learned.
+
+**Technologies:**
+
+`Java 21` `Spring Boot 3.5` `Thymeleaf` `MySQL 8` `HTML` `CSS` `JavaScript` `Maven`
+
+**Key Implementations:**
+
+- Developed public-facing and administrative portal functionality.
+- Implemented Document Management System (DMS).
+- Migrated document storage from filesystem-based storage to MySQL LONGBLOB.
+- Developed template and lessons-learned management functionality.
+- Implemented assessment checklist management.
+- Worked on website analytics and administrative features.
+- Configured application security and Linux deployment requirements.
+
+**Focus:** Enterprise web development, document management and backend engineering.
+
+---
+
+### 4. 🦺 SafeGuard AI – PPE Compliance System
+
+**AI-Based Personal Protective Equipment Detection Platform**
+
+A machine vision-based application designed to support workplace PPE compliance monitoring and detection.
+
+**Technologies:**
+
+`Node.js` `Express.js` `Prisma` `PostgreSQL` `REST API` `Socket.IO` `Chart.js` `JavaScript`
+
+**Key Implementations:**
+
+- Developed backend APIs for PPE compliance management.
+- Integrated PostgreSQL using Prisma ORM.
+- Implemented real-time communication using Socket.IO.
+- Designed monitoring dashboards and compliance visualizations.
+- Worked on backend data processing and application integration.
+
+**Focus:** AI-assisted monitoring, real-time communication and workplace safety.
+
+---
+
+### 5. 🏠 Hostel Outpass Management System
+
+**Web-Based Hostel Permission Management Application**
+
+A web application designed to simplify hostel outpass requests, approvals and management.
+
+**Technologies:**
+
+`Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript`
+
+**Key Implementations:**
+
+- Student outpass request management.
+- Backend REST API development.
+- Database integration.
+- Request tracking and approval workflows.
+
+**Focus:** Java Full Stack Development and database-driven applications.
+
+---
+
+> 📌 Project repositories and demonstrations will be linked here as they become publicly available.
+
+---
+
+## 💼 Professional Experience
+
+### Software Development Intern | IAST Software Solutions Pvt. Ltd.
+
+**Technical Areas:**
+
+- Contributed to enterprise software development and application engineering.
+- Worked on Java and Spring Boot-based web application development.
+- Developed and enhanced Quality Management Portal functionality.
+- Worked on IoT platform architecture and frontend integration.
+- Explored AWS services and cloud-based application architecture.
+- Worked with backend APIs, database integration and security implementation.
+- Participated in technical discussions, implementation reviews and project improvements.
+
+**Technologies:**
+
+`Java` `Spring Boot` `Golang` `React` `TypeScript` `PostgreSQL` `MySQL` `Kafka` `Redis` `AWS` `Docker` `Terraform`
+
+### Java Full Stack Development | LIVEWIRE Software Training Institute
+
+**Completed: December 2025**
+
+- Developed a strong foundation in Core Java and Object-Oriented Programming.
+- Worked with JDBC and relational database integration.
+- Learned Java web application development.
+- Practiced HTML, CSS, JavaScript and Bootstrap.
+- Worked with MySQL and Git-based development workflows.
+
+**Technologies:**
+
+`Java` `JDBC` `SQL` `HTML` `CSS` `JavaScript` `Bootstrap` `Git`
+
+---
+
+## 🎓 Education
+
+**B.Tech – Information Technology**
+
+The Kavery Engineering College (Autonomous), Salem  
+Affiliated to Anna University
+
+**Graduation Year:** 2026  
+**CGPA:** 8.01 / 10
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899&text_color=E5E7EB" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most Used Languages"/>
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_GITHUB_USERNAME]&theme=transparent&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=EC4899&sideNums=A78BFA" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+### 📈 Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&bg_color=0D1117&color=A78BFA&line=EC4899&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true" alt="GitHub Activity Graph"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+
+</div>
 
 <!--
-GitHub Action Setup:
+GITHUB CONTRIBUTION SNAKE ACTION
 
 Create:
 .github/workflows/snake.yml
 
-Add the following workflow:
+Add:
 
 name: Generate Contribution Snake
 
@@ -167,10 +329,11 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
 
     steps:
@@ -190,138 +353,108 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-After adding the workflow:
-1. Push the workflow to your main branch.
-2. Open GitHub Actions.
-3. Run the Generate Contribution Snake workflow.
-4. Enable GitHub Actions permissions to write repository contents.
-5. Verify that the output branch is generated.
+SETUP:
+1. Create .github/workflows/snake.yml.
+2. Add the workflow above.
+3. Push it to your main branch.
+4. Enable read/write repository permissions for GitHub Actions.
+5. Run the workflow from the Actions tab.
+6. Verify that the output branch is generated.
 -->
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+## 🎯 Current Focus
 
-<h2 align="center">🚀 Featured Projects</h2>
+<div align="center">
 
-<p align="center">
-  A collection of projects that represent my learning and creativity.
-</p>
+| Area | Current Focus |
+|:---|:---|
+| Backend Engineering | Java, Spring Boot, Golang |
+| Frontend Development | React, TypeScript, RxJS |
+| Cloud Computing | AWS, API Gateway, Cognito |
+| IoT Development | AWS IoT Core, MQTT, ESP32 |
+| Event-Driven Systems | Apache Kafka, Redis |
+| Database Engineering | PostgreSQL, MySQL |
+| DevOps & Infrastructure | Docker, Kubernetes, Terraform |
+| Future Exploration | AI Integration and Intelligent Applications |
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">💎 [PROJECT_ONE_NAME]</h3>
-
-<p align="center">
-  [PROJECT_ONE_DESCRIPTION]
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Technology-[TECH_STACK]-EF93C4?style=flat-square"/>
-</p>
-
-<p align="center">
-  <a href="[PROJECT_ONE_GITHUB_URL]">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🌸 [PROJECT_TWO_NAME]</h3>
-
-<p align="center">
-  [PROJECT_TWO_DESCRIPTION]
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Technology-[TECH_STACK]-F8BBD0?style=flat-square"/>
-</p>
-
-<p align="center">
-  <a href="[PROJECT_TWO_GITHUB_URL]">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
+## 🌐 Coding & Developer Profiles
 
-<h2 align="center">🌐 Let's Connect & Collaborate!</h2>
+<div align="center">
 
-<p align="center">
-  I'm always excited to connect with developers, exchange ideas, and collaborate on interesting projects.
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://github.com/[YOUR_GITHUB_USERNAME]">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+<a href="[YOUR_LEETCODE_PROFILE_URL]">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<a href="[YOUR_PORTFOLIO_URL]">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
+</div>
 
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+---
+
+## 📫 Let's Connect!
+
+<div align="center">
+
+I'm always interested in connecting with developers, learning new technologies, sharing knowledge and collaborating on innovative projects.
+
+<br/>
+
+<a href="[YOUR_LINKEDIN_URL]">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-</p>
+<a href="[YOUR_INSTAGRAM_URL]">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="[YOUR_X_URL]">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+</a>
+
+<a href="[YOUR_YOUTUBE_URL]">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+
+</div>
 
 ---
 
-<!-- ==================== SUPPORT ==================== -->
+## 💜 A Little Motivation
 
-<h2 align="center">💖 Support My Work</h2>
+<div align="center">
 
-<p align="center">
-  If you like my projects, consider giving them a ⭐.
-  Your support motivates me to keep building and learning!
-</p>
+### "Great software is built one problem, one solution, and one improvement at a time."
 
-<p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+**Keep Learning. Keep Building. Keep Innovating.**
 
----
+<img src="https://img.shields.io/badge/Passion-Software%20Development-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Mindset-Growth-A78BFA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Future-Innovation-EC4899?style=for-the-badge"/>
+
+</div>
 
 <!-- ==================== FOOTER ==================== -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Waving Footer"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>✨ Designed with by SRIKANTH Y ✨</b>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A78BFA,100:EC4899&height=130&section=footer" alt="Purple Pink Waving Footer"/>
 
-<p align="center">
-  <i>"[YOUR_FAVORITE_QUOTE]"</i>
-</p>
+**✨ Designed & Developed with 💜 by Srikanth Yuvarajan ✨**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Keep%20Learning-Keep%20Building-FF69B4?style=flat-square"/>
-</p>
+</div>
