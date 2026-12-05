@@ -76,7 +76,7 @@ I'm particularly interested in backend engineering, distributed systems, cloud a
 **Programming Languages**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,go,js,ts,python,c,cpp&amp;theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=java,go,js,ts,python;theme=dark" alt="Programming Languages"/>
 </p>
 
 **Frontend Development**
