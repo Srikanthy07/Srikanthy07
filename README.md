@@ -17,6 +17,30 @@ alt="Srikanth Y Profile Banner"
 
 <!-- ==================== PROFILE BADGES ==================== -->
 
+<h3>Software Developer | Java Full Stack Developer | IoT & Cloud Enthusiast</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Solutions;Java+%7C+Spring+Boot+%7C+React+%7C+Golang;Exploring+Cloud+Computing+%26+AWS;Developing+IoT+%26+Event-Driven+Systems;Turning+Ideas+Into+Real-World+Applications" alt="Typing Animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-A78BFA?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-EC4899?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&label=PROFILE+VIEWS&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=7C3AED&labelColor=1A1B27" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=EC4899&labelColor=1A1B27" alt="GitHub Stars"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Focus-Backend%20%26%20Full%20Stack-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Interest-Cloud%20%26%20IoT-A78BFA?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mindset-Always%20Learning-EC4899?style=flat-square"/>
+
+</div>
+
 <img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-6D28D9?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Degree"/>
 
 <img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-7C3AED?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Specialization"/>
