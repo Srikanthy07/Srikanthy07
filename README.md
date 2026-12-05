@@ -3,21 +3,29 @@
 
 <!-- ==================== HEADER BANNER ==================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Cloud%20%26%20IoT%20Enthusiast&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Srikanth Y Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:A78BFA,100:EC4899&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Cloud%20%26%20IoT&amp;descAlignY=58&amp;descSize=17" width="100%" alt="Srikanth Y Profile Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Passionate+Software+Developer;Java+and+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud+and+IoT;Developing+Real-Time+Distributed+Systems;Turning+Ideas+Into+Reality" alt="Typing animation"/>
+<!-- ==================== TYPING ANIMATION ==================== -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Passionate+Software+Developer;Java+and+Spring+Boot+Developer;Building+Scalable+Backend+Applications;Exploring+AWS+Cloud+and+IoT;Developing+Real-Time+Distributed+Systems;Turning+Ideas+Into+Reality" alt="Typing Animation"/>
 
 <br/>
 
+<!-- ==================== PROFILE BADGES ==================== -->
+
 <img src="https://img.shields.io/badge/Degree-B.Tech%20Information%20Technology-6D28D9?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Degree"/>
+
 <img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-7C3AED?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Specialization"/>
+
 <img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-4C1D95?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Location"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&amp;color=6D28D9&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?style=for-the-badge&amp;color=8B5CF6&amp;labelColor=1a1a2e" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=Srikanthy07&amp;color=6D28D9&amp;style=for-the-badge&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<img src="https://img.shields.io/github/followers/Srikanthy07?style=for-the-badge&amp;color=7C3AED&amp;labelColor=1a1a2e" alt="GitHub Followers"/>
+
+<img src="https://img.shields.io/github/stars/Srikanthy07?style=for-the-badge&amp;color=8B5CF6&amp;labelColor=1a1a2e" alt="GitHub Stars"/>
 
 </div>
 
@@ -34,28 +42,33 @@ name: "Srikanth Y"
 role: "Software Developer"
 specialization: "Java Full Stack Development"
 education: "B.Tech Information Technology"
-focus:
+
+technical_focus:
   - Backend Engineering
+  - Full Stack Development
   - Cloud Computing
   - IoT Development
   - Distributed Systems
+
 interests:
   - AWS Cloud Architecture
   - Event-Driven Architecture
+  - Device Security and PKI
   - AI Integration
   - Enterprise Applications
+
 mindset: "Clean Architecture, Problem Solving, Continuous Learning"
 ```
 
 </div>
 
-I'm a Software Developer with a B.Tech in Information Technology and a specialization in Java Full Stack Development.
+I'm a Software Developer with a B.Tech in Information Technology and specialization in Java Full Stack Development.
 
 I enjoy designing and developing scalable web applications, backend services, cloud-integrated platforms, and real-time IoT solutions.
 
 My technical experience includes Java, Spring Boot, React, TypeScript, Golang, PostgreSQL, MySQL, Kafka, Redis, and AWS technologies.
 
-I am particularly interested in backend engineering, distributed systems, cloud architecture, device security, and building production-ready applications.
+I'm particularly interested in backend engineering, distributed systems, cloud architecture, device security, and building reliable production-ready applications.
 
 **🔭 Open to:** Software Developer · Java Developer · Backend Developer · Full Stack Developer
 
@@ -71,7 +84,7 @@ I am particularly interested in backend engineering, distributed systems, cloud 
   <img src="https://skillicons.dev/icons?i=java,go,js,ts,python,c,cpp&amp;theme=dark" alt="Programming Languages"/>
 </p>
 
-**Web Development**
+**Frontend Development**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite,bootstrap&amp;theme=dark" alt="Frontend Technologies"/>
@@ -83,13 +96,13 @@ I am particularly interested in backend engineering, distributed systems, cloud 
   <img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate&amp;theme=dark" alt="Backend Technologies"/>
 </p>
 
-**Databases and Messaging**
+**Databases & Messaging**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,kafka&amp;theme=dark" alt="Databases and Messaging"/>
 </p>
 
-**Cloud and DevOps**
+**Cloud & DevOps**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux&amp;theme=dark" alt="Cloud and DevOps"/>
@@ -108,7 +121,7 @@ I am particularly interested in backend engineering, distributed systems, cloud 
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🔹 Reactive IoT Platform – Real-Time Telemetry Monitoring and Processing System</b></summary>
+<summary><b>🔹 Reactive IoT Platform – Real-Time Telemetry Monitoring & Processing System</b></summary>
 
 <br/>
 
@@ -329,8 +342,8 @@ Affiliated to Anna University
 
 <div align="center">
 
-<a href="https://github.com/[YOUR_GITHUB_USERNAME]">
-  <img src="https://img.shields.io/badge/GitHub-SRIKANTH-5B21B6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+<a href="https://github.com/Srikanthy07">
+  <img src="https://img.shields.io/badge/GitHub-Srikanthy07-5B21B6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="[YOUR_LEETCODE_PROFILE_URL]">
@@ -345,13 +358,13 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=c9d1d9" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Srikanthy07&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=c9d1d9" alt="GitHub Statistics"/>
 
-<img height="180" src="https://streak-stats.demolab.com/?user=[YOUR_GITHUB_USERNAME]&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
+<img height="180" src="https://streak-stats.demolab.com/?user=Srikanthy07&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=8B5CF6&amp;fire=A78BFA&amp;currStreakLabel=A78BFA" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;text_color=c9d1d9" alt="Most Used Programming Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srikanthy07&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=A78BFA&amp;text_color=c9d1d9" alt="Most Used Programming Languages"/>
 
 </div>
 
@@ -361,7 +374,7 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&amp;bg_color=0d1117&amp;color=A78BFA&amp;line=8B5CF6&amp;point=FFFFFF&amp;area=true&amp;area_color=7C3AED&amp;hide_border=true" alt="GitHub Contribution Activity"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Srikanthy07&amp;bg_color=0d1117&amp;color=A78BFA&amp;line=8B5CF6&amp;point=FFFFFF&amp;area=true&amp;area_color=7C3AED&amp;hide_border=true" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -371,7 +384,7 @@ Affiliated to Anna University
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Srikanthy07/Srikanthy07/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
@@ -486,7 +499,7 @@ open_to:
 
 *"Building today, learning every day, and engineering tomorrow."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:A78BFA,100:EC4899&amp;height=120&amp;section=footer" width="100%" alt="Footer Banner"/>
 
 **✨ Keep Learning · Keep Building · Keep Innovating ✨**
 
