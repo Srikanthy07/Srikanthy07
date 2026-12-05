@@ -27,13 +27,7 @@ alt="Srikanth Y Profile Banner"
 <img src="https://img.shields.io/badge/Specialization-Java%20Full%20Stack-A78BFA?style=for-the-badge&logo=java&logoColor=white"/>
 <img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-EC4899?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&label=PROFILE+VIEWS&color=A78BFA&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?label=FOLLOWERS&style=for-the-badge&color=7C3AED&labelColor=1A1B27" alt="GitHub Followers"/>
-<img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?label=TOTAL%20STARS&style=for-the-badge&color=EC4899&labelColor=1A1B27" alt="GitHub Stars"/>
-
----
+<br/>
 
 ## 🧠 About Me
 
