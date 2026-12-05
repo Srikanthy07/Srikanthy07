@@ -3,7 +3,11 @@
 
 <!-- ==================== HEADER BANNER ==================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,50:A78BFA,100:EC4899&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Cloud%20%26%20IoT&amp;descAlignY=58&amp;descSize=17" width="100%" alt="Srikanth Y Profile Banner"/>
+<img
+src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=220&amp;section=header&amp;text=Srikanth%20Y&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Java%20Developer%20%7C%20Cloud%20and%20IoT&amp;descAlignY=58&amp;descSize=18"
+width="100%"
+alt="Srikanth Y Profile Banner"
+/>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 
