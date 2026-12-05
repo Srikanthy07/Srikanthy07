@@ -301,16 +301,6 @@ Affiliated to Anna University
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://ghchart.rshah.org/A78BFA/Srikanthy07" alt="GitHub Contribution Activity"/>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 ```yaml
